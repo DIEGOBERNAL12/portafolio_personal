@@ -54,3 +54,125 @@
 .navbar-nav .nav-link:hover {
     color: var(--primary-color) !important;
 }
+
+.dropdown-item {
+    color: #000000 !important;
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: color 0.3s;
+    border-radius: 20px;
+}
+
+.dropdown-item:hover {
+    color: var(--primary-color) !important;
+}
+
+/* Footer */
+
+footer{
+    background: #00ACC1;
+    padding: 3rem 0 1.5rem;
+    border-top: 2px solid rgba(255,255,255,0.05);
+}
+
+#hero {
+    width: 100%;
+    position: relative;
+    padding-top: 20px;
+    padding-bottom: 680px;
+    height: 80vh;
+    scroll-snap-align: start;
+}
+
+.redes {
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.5);
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    border-radius: 50px;
+    width: 600px;
+    height: 80px;
+}
+
+.redes a {
+    font-size: 1.5rem;
+    margin: 0 2.5rem;
+    color: var(--white-color);
+    border: 3px solid var(--primary-color);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+.redes a:hover {
+    color: var(--dark-bg);
+    border-color: var(--primary-color);
+    transform: scale(1.15) rotate(5deg);
+    box-shadow: 0px 0px 15px var(--primary-color);
+}
+
+#hero h2 {
+    font-size: var(--fs-tittle3);
+    color: var(--white-color);
+    margin: 40px 0 0 50px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+#hero hr {
+    margin: 5px 70% 40px 80px;
+    border: 0;
+    height: 3px;
+    background: #000000;
+    animation: expandLine 1.5s ease-out;
+    margin-left: 100px;
+    margin-top: 10px;
+}
+
+#pHero1 {
+    font-family: 'Martel', serif;
+    font-size: 30px;
+    color: #000000;
+    font-weight: 100;
+    text-shadow: 0 0 20px rgba(0, 124, 145, 0.5);
+}
+
+#pHero2 {
+    font-family: 'Martel', serif;
+    font-size: 22px;
+    color: #000000;
+    font-weight: 600;
+    text-align: right;
+    margin-bottom: 100px;
+}
+
+#hero span {
+    font-size: 30px;
+    color: var(--primary-color);
+    text-shadow: 0 0 30px rgba(0, 124, 145, 0.6);
+}
+
+#hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 92px;
+    font-weight: 700;
+    color: #007C91;
+    letter-spacing: 2px;
+    padding: 20px 0 10px 40px;
+    text-shadow: 0 0 40px rgba(0, 124, 145, 0.4);
+    animation: glow 3s ease-in-out infinite alternate;
+}
+
+#imagenMia {
+    display: block;
+    width: 500px;
+    text-align: right;
+    margin-right: 10px;
+}
